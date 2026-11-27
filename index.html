@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebGL Lab</title>
+    <meta name="description" content="Eight shader sketches adapted from ykob/sketch-threejs, ported to three.js r187 and Vite, curated and redesigned by Jordan Perez." />
+    <meta name="theme-color" content="#050310" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%234cc9f0' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%237df9ff'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="gallery">
+    <div class="starfield" aria-hidden="true"></div>
+    <header class="hero">
+      <p class="eyebrow">WebGL Lab <span>/ three.js r187</span></p>
+      <h1>Shaders, ported <em>forward.</em></h1>
+      <p class="lede">
+        Eight GPU sketches from Yoichi Kobayashi's sketch-threejs, moved from three.js r128 and a
+        gulp build to r187 and Vite. Each one notes what its shaders actually do.
+      </p>
+    </header>
+    <main>
+      <ul class="grid" id="grid"></ul>
+    </main>
+    <footer class="footer">
+      <p>
+        Adapted from <a href="https://github.com/ykob/sketch-threejs" rel="noopener">ykob/sketch-threejs</a>
+        by Yoichi Kobayashi (MIT). Ported to three.js r187 and Vite, curated and redesigned by
+        <a href="https://jordanperez.dev" rel="noopener">Jordan Perez</a>.
+      </p>
+      <p class="footer-links">
+        <a href="https://github.com/Jewgah/webgl-lab" rel="noopener">Source</a>
+        <a href="https://github.com/Jewgah/webgl-lab/blob/main/LICENSE" rel="noopener">MIT License</a>
+        <a href="https://jordanperez.dev" rel="noopener">jordanperez.dev</a>
+      </p>
+    </footer>
+    <script type="module" src="/src/gallery.js"></script>
+  </body>
+</html>
